@@ -4,5 +4,8 @@ var CFG = {
   DATE: "శనివారం, 5 డిసెంబర్ 2026",                    // e.g. "శనివారం, 20 డిసెంబర్"
   TIME: "ఉదయం 8:00",                    // e.g. "సాయంత్రం 7:00"
   DURATION: "",                // e.g. "45 నిమిషాలు"
+  INSTAGRAM: "",               // e.g. "https://instagram.com/yourhandle"
+  GROUP: "",                   // WhatsApp group invite link (optional)
+  SITE: "",                    // your live page link, used in the Share button
   WEBHOOK: ""                  // optional: Google Apps Script / Formspree URL to store leads
 };

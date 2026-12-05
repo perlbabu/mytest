@@ -73,6 +73,13 @@ footer{text-align:center;font-size:.8rem;color:var(--sub);padding:0 18px 30px}
     </ul>
     <a class="btn pink" href="checklist.html">Gifts ఇప్పుడే చూడండి →</a>
   </div>
+  <div class="card" id="more">
+    <h2>🤝 ఇంకా ఏమైనా?</h2>
+    <a class="btn pink" id="share" href="#">మీ స్నేహితురాలికి కూడా Share చేయండి →</a>
+    <a class="btn" id="grp" href="#" style="display:none;background:#25D366">WhatsApp Group లో Join అవ్వండి →</a>
+    <a class="btn" id="ig" href="#" style="display:none;background:#7B2A8C">Instagram లో Follow చేయండి →</a>
+    <p class="note">Event ఉన్న ఇంకో అమ్మకి ఈ Free Workshop ఉపయోగపడుతుంది.</p>
+  </div>
 </div>
 
 <footer>Kids Makeup Studio · Workshop సలహాలు సాధారణ మార్గదర్శకాలు మాత్రమే. Results గ్యారంటీ కాదు.<br><a href="index.html" style="color:var(--pink)">← Home</a></footer>
@@ -86,6 +93,11 @@ if(L&&L.name)document.getElementById("who").textContent=L.name;
 var msg="నమస్తే! చిన్ని చరిత్ర FREE Workshop కి నా Seat Confirm చేయండి.";
 if(L)msg+="\nపేరు: "+L.name+"\nవయసు: "+L.age+"\nCharacter: "+L.character+(L.event?"\nEvent: "+L.event:"");
 document.getElementById("wa").href="https://wa.me/"+CFG.WA_NUMBER+"?text="+encodeURIComponent(msg);
+var site=CFG.SITE||location.href.replace(/thank-you\.html.*$/,"index.html");
+var sm="చిన్ని చరిత్ర FREE Workshop: మీ పాపని Stage Star చేసే Look Secrets. "+(CFG.DATE?CFG.DATE+(CFG.TIME?", "+CFG.TIME:"")+". ":"")+"Register: "+site;
+document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(sm);
+if(CFG.GROUP){var g=document.getElementById("grp");g.href=CFG.GROUP;g.style.display="block";}
+if(CFG.INSTAGRAM){var i=document.getElementById("ig");i.href=CFG.INSTAGRAM;i.style.display="block";}
 </script>
 </body>
 </html>
