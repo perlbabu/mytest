@@ -6,6 +6,6 @@ var CFG = {
   DURATION: "",                // e.g. "45 నిమిషాలు"
   INSTAGRAM: "",               // e.g. "https://instagram.com/yourhandle"
   GROUP: "",                   // WhatsApp group invite link (optional)
-  SITE: "",                    // your live page link, used in the Share button
+  SITE: "https://way2ai.ai/new/",                    // your live page link, used in the Share button
   WEBHOOK: ""                  // optional: Google Apps Script / Formspree URL to store leads
 };
