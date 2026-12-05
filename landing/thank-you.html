@@ -26,7 +26,7 @@ ol{margin:0 0 0 20px}ol li{padding:5px 0}
 ul{list-style:none}ul li{padding:6px 0 6px 30px;position:relative}ul li:before{content:"🎁";position:absolute;left:0}
 .note{font-size:.85rem;color:var(--sub);margin-top:8px}
 .warn{background:#fff7e0;border:2px dashed var(--gold);border-radius:14px;padding:12px 16px;font-weight:600;margin-bottom:16px}
-.done{display:none;background:linear-gradient(160deg,var(--bg),var(--bg2));color:#fff;text-align:center;border-radius:18px;padding:30px 20px;margin-bottom:16px;box-shadow:0 10px 28px rgba(74,20,89,.25)}.done .big{font-size:3rem}.done h2{color:var(--gold);font-size:1.6rem;margin:6px 0}.done p{color:#eadfff}
+.done{display:block;background:linear-gradient(160deg,var(--bg),var(--bg2));color:#fff;text-align:center;border-radius:18px;padding:30px 20px;margin-bottom:16px;box-shadow:0 10px 28px rgba(74,20,89,.25)}.done .big{font-size:3rem}.done h2{color:var(--gold);font-size:1.6rem;margin:6px 0}.done p{color:#eadfff}
 footer{text-align:center;font-size:.8rem;color:var(--sub);padding:0 18px 30px}
 </style>
 </head>
@@ -42,8 +42,8 @@ footer{text-align:center;font-size:.8rem;color:var(--sub);padding:0 18px 30px}
   <div class="done" id="done">
     <div class="big">🙏</div>
     <h2>ధన్యవాదాలు!</h2>
-    <p>WhatsApp లో Message పంపినందుకు ధన్యవాదాలు. మీ Seat వివరాలు, Workshop Link మరియు 3 Free Gifts WhatsApp లో పంపుతాము.</p>
-    <p style="margin-top:8px;font-weight:700;color:var(--gold)">మిమ్మల్ని Workshop లో కలుద్దాం! 💖</p>
+    <p id="done-p">మీ వివరాలు ఇచ్చినందుకు ధన్యవాదాలు. చివరి Step: కింద ఉన్న WhatsApp బటన్ నొక్కి Message పంపండి, అప్పుడు మీ Seat Confirm అవుతుంది.</p>
+    <p id="done-q" style="margin-top:8px;font-weight:700;color:var(--gold)">మిమ్మల్ని Workshop లో కలుద్దాం! 💖</p>
   </div>
   <div class="warn" id="warn">⚠️ Seat Confirm అవ్వాలంటే, కింద ఉన్న WhatsApp బటన్ నొక్కి Message పంపండి.</div>
 
@@ -104,9 +104,8 @@ var site=CFG.SITE||location.href.replace(/thank-you\.html.*$/,"index.html");
 var sm="చిన్ని చరిత్ర FREE Workshop: మీ పాపని Stage Star చేసే Look Secrets. "+(CFG.DATE?CFG.DATE+(CFG.TIME?", "+CFG.TIME:"")+". ":"")+"Register: "+site;
 document.getElementById("wa").addEventListener("click",function(){
   setTimeout(function(){
-    document.getElementById("done").style.display="block";
+    document.getElementById("done-p").textContent="WhatsApp లో Message పంపినందుకు ధన్యవాదాలు. Workshop Link, 3 Free Gifts WhatsApp లో పంపుతాము.";
     document.getElementById("warn").style.display="none";
-    document.getElementById("done").scrollIntoView({behavior:"smooth",block:"center"});
   },600);
 });
 document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(sm);
