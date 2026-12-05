@@ -2,7 +2,7 @@
 var CFG = {
   WA_NUMBER: "917032920093",   // WhatsApp number with country code, digits only
   DATE: "శనివారం, 5 డిసెంబర్ 2026",                    // e.g. "శనివారం, 20 డిసెంబర్"
-  TIME: "",                    // e.g. "సాయంత్రం 7:00"
+  TIME: "ఉదయం 8:00",                    // e.g. "సాయంత్రం 7:00"
   DURATION: "",                // e.g. "45 నిమిషాలు"
   WEBHOOK: ""                  // optional: Google Apps Script / Formspree URL to store leads
 };
