@@ -4,92 +4,66 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ధన్యవాదాలు | చిన్ని చరిత్ర Workshop</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#4A1459;--bg2:#7B2A8C;--pink:#C2185B;--gold:#F2B632;--soft:#FFF3FA;--ink:#2B1033;--sub:#5d4a7a;--wa:#128C4A}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Noto Sans Telugu",system-ui,sans-serif;color:var(--ink);background:var(--soft);line-height:1.65}
-.hero{background:linear-gradient(160deg,var(--bg),var(--bg2));color:#fff;text-align:center;padding:30px 18px 44px}
-.tick{width:74px;height:74px;border-radius:50%;background:var(--gold);color:var(--bg);display:grid;place-items:center;font-size:2.2rem;font-weight:900;margin:0 auto 14px}
-.step{color:#ffd27a;font-weight:800;font-size:.85rem}
-h1{font-size:clamp(1.4rem,4.8vw,2rem);line-height:1.3;margin:8px 0}
-.hero p{color:#eadfff;max-width:520px;margin:0 auto}
-.wrap{max-width:560px;margin:-24px auto 0;padding:0 18px 40px}
-.card{background:#fff;border-radius:18px;padding:22px;margin-bottom:16px;box-shadow:0 10px 28px rgba(74,20,89,.12)}
-.card h2{font-size:1.15rem;color:var(--bg2);margin-bottom:10px}
-.meta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.meta div{background:var(--soft);border-radius:12px;padding:10px 14px}.meta small{display:block;color:var(--pink);font-weight:800;font-size:.72rem}
-.btn{display:block;text-align:center;text-decoration:none;color:#fff;background:var(--wa);padding:15px;border-radius:999px;font-weight:800;font-size:1.05rem;box-shadow:0 8px 22px rgba(18,140,74,.4);margin-top:12px}
-.btn.pink{background:var(--pink);box-shadow:0 8px 22px rgba(194,24,91,.4)}
-ol{margin:0 0 0 20px}ol li{padding:5px 0}
-ul{list-style:none}ul li{padding:6px 0 6px 30px;position:relative}ul li:before{content:"🎁";position:absolute;left:0}
-.note{font-size:.85rem;color:var(--sub);margin-top:8px}
-.warn{background:#fff7e0;border:2px dashed var(--gold);border-radius:14px;padding:12px 16px;font-weight:600;margin-bottom:16px}
-.done{display:block;background:linear-gradient(160deg,var(--bg),var(--bg2));color:#fff;text-align:center;border-radius:18px;padding:30px 20px;margin-bottom:16px;box-shadow:0 10px 28px rgba(74,20,89,.25)}.done .big{font-size:3rem}.done h2{color:var(--gold);font-size:1.6rem;margin:6px 0}.done p{color:#eadfff}
-footer{text-align:center;font-size:.8rem;color:var(--sub);padding:0 18px 30px}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@400;600;800&family=Noto+Serif+Telugu:wght@800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="hero">
-  <div class="tick">✓</div>
-  <div class="step">STEP 2 / 2 · REGISTERED</div>
-  <h1><span id="who">అమ్మా</span>, మీ Seat Request అందింది! 🎉</h1>
-  <p>చివరి Step: WhatsApp లో Message పంపండి. అప్పుడు Workshop link, 3 Free Gifts మీకు వస్తాయి.</p>
-</div>
+<div class="strip">FREE LIVE Workshop · <span class="js-date">[తేదీ]</span> · <span class="js-time">[టైమ్]</span></div>
+<div class="nav"><div class="logo">Kids Makeup <span>Studio</span></div><a href="index.html" class="muted" style="font-size:.9rem">Home</a></div>
 
-<div class="wrap">
+<main class="page">
+  <div class="progress" aria-label="Step 2 of 2"><i class="on"></i><i class="on"></i></div>
+  <span class="tag">Step 2 / 2</span>
+
   <div class="done" id="done">
-    <div class="big">🙏</div>
-    <h2>ధన్యవాదాలు!</h2>
-    <p id="done-p">మీ వివరాలు ఇచ్చినందుకు ధన్యవాదాలు. చివరి Step: కింద ఉన్న WhatsApp బటన్ నొక్కి Message పంపండి, అప్పుడు మీ Seat Confirm అవుతుంది.</p>
-    <p id="done-q" style="margin-top:8px;font-weight:700;color:var(--gold)">మిమ్మల్ని Workshop లో కలుద్దాం! 💖</p>
-  </div>
-  <div class="warn" id="warn">⚠️ Seat Confirm అవ్వాలంటే, కింద ఉన్న WhatsApp బటన్ నొక్కి Message పంపండి.</div>
-
-  <div class="card">
-    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp లో Seat Confirm చేయండి →</a>
-    <p class="note">Message ముందే రాసి ఉంటుంది. మీరు Send నొక్కితే చాలు.</p>
+    <h2>ధన్యవాదాలు, <span id="who">అమ్మా</span>!</h2>
+    <p id="done-p">మీ వివరాలు ఇచ్చినందుకు ధన్యవాదాలు. చివరి step: కింద ఉన్న WhatsApp బటన్ నొక్కి message పంపండి, అప్పుడు మీ seat confirm అవుతుంది.</p>
+    <p id="done-q" style="margin-top:8px;color:var(--gold);font-weight:800">మిమ్మల్ని Workshop లో కలుద్దాం!</p>
   </div>
 
-  <div class="card">
-    <h2>📅 మీ Workshop వివరాలు</h2>
+  <div class="callout" id="warn">Seat confirm అవ్వాలంటే, కింద ఉన్న WhatsApp బటన్ నొక్కి message పంపండి.</div>
+  <p class="stack" style="margin-bottom:22px"><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener" style="display:block;text-align:center">WhatsApp లో Seat Confirm చేయండి<small>Message ముందే రాసి ఉంటుంది, Send నొక్కితే చాలు</small></a></p>
+
+  <div class="box">
+    <h2>Workshop వివరాలు</h2>
     <div class="meta">
       <div><small>తేదీ</small><b class="js-date">[తేదీ]</b></div>
       <div><small>టైమ్</small><b class="js-time">[టైమ్]</b></div>
       <div><small>సమయం</small><b class="js-dur">[నిమిషాలు]</b></div>
-      <div><small>Live On</small><b>Zoom / Meet · తెలుగు</b></div>
+      <div><small>ఎక్కడ</small><b>Zoom / Meet, తెలుగులో</b></div>
     </div>
   </div>
 
-  <div class="card">
-    <h2>ఇప్పుడు ఏమి చేయాలి?</h2>
+  <div class="box">
+    <h2>ఇప్పుడు ఏమి చేయాలి</h2>
     <ol>
-      <li>WhatsApp లో Seat Confirm Message పంపండి.</li>
-      <li>Workshop రోజు, ముందే Link తో Reminder వస్తుంది.</li>
-      <li>మీ పాప ఫోటో (Face clean గా ఉన్నది) సిద్ధంగా ఉంచండి, Look Plan కి ఉపయోగపడుతుంది.</li>
+      <li>WhatsApp లో seat confirm message పంపండి.</li>
+      <li>Workshop రోజు ముందే link తో reminder వస్తుంది.</li>
+      <li>పాప ఫోటో (ముఖం clean గా ఉన్నది) సిద్ధంగా ఉంచండి, look plan కి ఉపయోగపడుతుంది.</li>
     </ol>
   </div>
 
-  <div class="card">
-    <h2>🎁 మీ 3 FREE Gifts</h2>
-    <ul>
-      <li>చిన్ని చరిత్ర Look Checklist (7 తప్పులు + Fix)</li>
-      <li>Age-wise Character Guide (1–15 ఏళ్లు)</li>
-      <li>Event రోజు 20-నిమిషాల Plan</li>
-    </ul>
-    <a class="btn pink" href="checklist.html">Gifts ఇప్పుడే చూడండి →</a>
+  <div class="box stack">
+    <h2>మీ 3 free gifts</h2>
+    <ol>
+      <li>చిన్ని చరిత్ర Look Checklist (7 తప్పులు + fix)</li>
+      <li>Age-wise Character Guide (1 నుండి 15 ఏళ్లు)</li>
+      <li>Event రోజు 20 నిమిషాల Plan</li>
+    </ol>
+    <a class="btn ghost" href="checklist.html">Gifts ఇప్పుడే చూడండి</a>
   </div>
-  <div class="card" id="more">
-    <h2>🤝 ఇంకా ఏమైనా?</h2>
-    <a class="btn pink" id="share" href="#">మీ స్నేహితురాలికి కూడా Share చేయండి →</a>
-    <a class="btn" id="grp" href="#" style="display:none;background:#25D366">WhatsApp Group లో Join అవ్వండి →</a>
-    <a class="btn" id="ig" href="#" style="display:none;background:#7B2A8C">Instagram లో Follow చేయండి →</a>
-    <p class="note">Event ఉన్న ఇంకో అమ్మకి ఈ Free Workshop ఉపయోగపడుతుంది.</p>
-  </div>
-</div>
 
-<footer>Kids Makeup Studio · Workshop సలహాలు సాధారణ మార్గదర్శకాలు మాత్రమే. Results గ్యారంటీ కాదు.<br><a href="index.html" style="color:var(--pink)">← Home</a></footer>
+  <div class="box stack" id="more">
+    <h2>ఇంకొక్క విషయం</h2>
+    <a class="btn ghost" id="share" href="#" target="_blank" rel="noopener">మీ స్నేహితురాలికి కూడా share చేయండి</a>
+    <a class="btn ghost" id="grp" href="#" style="display:none" target="_blank" rel="noopener">WhatsApp Group లో join అవ్వండి</a>
+    <a class="btn ghost" id="ig" href="#" style="display:none" target="_blank" rel="noopener">Instagram లో follow చేయండి</a>
+    <p class="muted" style="margin-top:10px;font-size:.88rem">Event ఉన్న ఇంకో అమ్మకి ఈ Workshop ఉపయోగపడుతుంది.</p>
+  </div>
+  <p class="muted" style="text-align:center;font-size:.8rem">Kids Makeup Studio · Workshop సలహాలు సాధారణ మార్గదర్శకాలు మాత్రమే. Results గ్యారంటీ కాదు.</p>
+</main>
 
 <script src="config.js"></script>
 <script>
@@ -102,15 +76,15 @@ if(L)msg+="\nపేరు: "+L.name+"\nవయసు: "+L.age+"\nCharacter: "+L.c
 document.getElementById("wa").href="https://wa.me/"+CFG.WA_NUMBER+"?text="+encodeURIComponent(msg);
 var site=CFG.SITE||location.href.replace(/thank-you\.html.*$/,"index.html");
 var sm="చిన్ని చరిత్ర FREE Workshop: మీ పాపని Stage Star చేసే Look Secrets. "+(CFG.DATE?CFG.DATE+(CFG.TIME?", "+CFG.TIME:"")+". ":"")+"Register: "+site;
-document.getElementById("wa").addEventListener("click",function(){
-  setTimeout(function(){
-    document.getElementById("done-p").textContent="WhatsApp లో Message పంపినందుకు ధన్యవాదాలు. Workshop Link, 3 Free Gifts WhatsApp లో పంపుతాము.";
-    document.getElementById("warn").style.display="none";
-  },600);
-});
 document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(sm);
 if(CFG.GROUP){var g=document.getElementById("grp");g.href=CFG.GROUP;g.style.display="block";}
 if(CFG.INSTAGRAM){var i=document.getElementById("ig");i.href=CFG.INSTAGRAM;i.style.display="block";}
+document.getElementById("wa").addEventListener("click",function(){
+  setTimeout(function(){
+    document.getElementById("done-p").textContent="WhatsApp లో message పంపినందుకు ధన్యవాదాలు. Workshop link, 3 free gifts WhatsApp లో పంపుతాము.";
+    document.getElementById("warn").style.display="none";
+  },600);
+});
 </script>
 </body>
 </html>

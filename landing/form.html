@@ -4,49 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Seat Register | చిన్ని చరిత్ర Workshop</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#4A1459;--bg2:#7B2A8C;--pink:#C2185B;--gold:#F2B632;--soft:#FFF3FA;--ink:#2B1033;--sub:#5d4a7a;--wa:#128C4A}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Noto Sans Telugu",system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg),var(--bg2));min-height:100vh;line-height:1.6;padding:0 0 40px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;color:#fff}
-.top b{color:var(--gold)}.top a{color:#ffd27a;text-decoration:none;font-size:.9rem}
-.wrap{max-width:520px;margin:0 auto;padding:0 18px}
-.step{text-align:center;color:#ffd27a;font-weight:800;font-size:.85rem;margin:8px 0}
-.bar{height:6px;background:rgba(255,255,255,.2);border-radius:6px;max-width:260px;margin:0 auto 18px}.bar i{display:block;height:100%;width:50%;background:var(--gold);border-radius:6px}
-h1{color:#fff;text-align:center;font-size:clamp(1.3rem,4.5vw,1.8rem);line-height:1.3;margin-bottom:8px}
-.sub{color:#e9ddff;text-align:center;margin-bottom:16px}
-.meta{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:600}
-form{background:#fff;border-radius:20px;padding:24px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
-label{display:block;font-weight:700;margin:14px 0 4px}label:first-child{margin-top:0}
-input,select{width:100%;padding:13px;border:1px solid #d9b3cc;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff}
-input:focus,select:focus{outline:2px solid var(--pink);border-color:var(--pink)}
-.err{color:#b00020;font-size:.85rem;display:none;margin-top:4px}
-.chk{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.85rem;color:var(--sub)}.chk input{width:20px;height:20px;margin-top:3px;flex:0 0 20px}
-.btn{width:100%;margin-top:18px;background:var(--pink);color:#fff;padding:15px;border:0;border-radius:999px;font-weight:800;font-size:1.05rem;cursor:pointer;font-family:inherit;box-shadow:0 8px 22px rgba(194,24,91,.45)}
-.btn:hover{filter:brightness(1.08)}
-.gift{margin-top:14px;font-size:.85rem;text-align:center;color:var(--sub)}
-.safe{text-align:center;color:#cfc3f2;font-size:.8rem;margin-top:14px}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@400;600;800&family=Noto+Serif+Telugu:wght@800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="top"><div>Kids Makeup <b>Studio</b></div><a href="index.html">← వెనక్కి</a></div>
-<div class="wrap">
-  <div class="step">STEP 1 / 2</div>
-  <div class="bar"><i></i></div>
-  <h1>మీ FREE Seat Book చేయండి</h1>
-  <p class="sub">చిన్ని చరిత్ర LIVE Workshop · మీ పాపని Stage Star చేసే Look Secrets</p>
-  <div class="meta"><span>📅 <b class="js-date">[తేదీ]</b></span><span>⏰ <b class="js-time">[టైమ్]</b></span><span>⏱ <b class="js-dur">[నిమిషాలు]</b></span><span>🎁 3 Free Gifts</span></div>
+<div class="strip">FREE LIVE Workshop · <span class="js-date">[తేదీ]</span> · <span class="js-time">[టైమ్]</span> · <span class="js-dur">[నిమిషాలు]</span></div>
+<div class="nav"><div class="logo">Kids Makeup <span>Studio</span></div><a href="index.html" class="muted" style="font-size:.9rem">← వెనక్కి</a></div>
 
-  <form id="f" novalidate>
+<main class="page">
+  <div class="progress" aria-label="Step 1 of 2"><i class="on"></i><i></i></div>
+  <span class="tag">Step 1 / 2</span>
+  <h1 style="font-size:clamp(1.5rem,5vw,2rem);margin-bottom:6px">మీ Free Seat Book చేయండి</h1>
+  <p class="muted" style="margin-bottom:20px">మీ పాప గురించి కొన్ని వివరాలు చెప్పండి. Workshop link, 3 free gifts WhatsApp లో పంపుతాం.</p>
+
+  <form class="paper" id="f" novalidate>
     <label for="nm">మీ పేరు</label>
     <input id="nm" autocomplete="name" placeholder="అమ్మ పేరు">
     <div class="err" id="e-nm">దయచేసి మీ పేరు రాయండి</div>
 
     <label for="ph">WhatsApp Number</label>
-    <input id="ph" type="tel" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10-digit number">
+    <input id="ph" type="tel" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10 అంకెల నంబర్">
     <div class="err" id="e-ph">10 అంకెల సరైన నంబర్ రాయండి</div>
 
     <label for="ag">పాప / బాబు వయసు</label>
@@ -58,20 +37,18 @@ input:focus,select:focus{outline:2px solid var(--pink);border-color:var(--pink)}
     <label for="dt">Event ఎప్పుడు? (ఐచ్ఛికం)</label>
     <input id="dt" placeholder="ఉదా: Jan 26 School Function">
 
-    <label class="chk"><input type="checkbox" id="cs" checked><span>Workshop link, Gifts కోసం WhatsApp లో నన్ను సంప్రదించడానికి అంగీకరిస్తున్నాను.</span></label>
+    <label class="chk"><input type="checkbox" id="cs" checked><span>Workshop link, gifts కోసం WhatsApp లో నన్ను సంప్రదించడానికి అంగీకరిస్తున్నాను.</span></label>
     <div class="err" id="e-cs">కొనసాగడానికి అంగీకరించాలి</div>
 
-    <button class="btn" type="submit">నా Free Seat Confirm చేయండి →</button>
-    <p class="gift">🎁 Checklist · Age Guide · 20-min Plan: అన్నీ FREE</p>
+    <button class="btn" type="submit">నా Free Seat Confirm చేయండి</button>
   </form>
-  <p class="safe">🔒 మీ వివరాలు ఎవరికీ షేర్ చేయం. Spam ఉండదు.</p>
-</div>
+  <p class="muted" style="margin-top:14px;font-size:.85rem;text-align:center">మీ వివరాలు ఎవరికీ share చేయం. Spam ఉండదు.</p>
+</main>
 
 <script src="config.js"></script>
 <script>
 function set(c,v){if(!v)return;document.querySelectorAll(c).forEach(function(e){e.textContent=v;});}
 set(".js-date",CFG.DATE);set(".js-time",CFG.TIME);set(".js-dur",CFG.DURATION);
-
 var f=document.getElementById("f");
 function show(id,bad){document.getElementById(id).style.display=bad?"block":"none";return !bad;}
 f.addEventListener("submit",function(e){
