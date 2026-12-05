@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinni Charitra | Kids Makeup Studio</title>
+<style>
+:root{--pink:#d6247d;--plum:#8e2a8c;--soft:#fff0f8;--gold:#f2b632;--ink:#2b1033}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+h1{font-size:clamp(1.8rem,5vw,3rem);line-height:1.2;color:var(--plum)}
+h2{font-size:clamp(1.4rem,3.5vw,2rem);color:var(--plum);margin-bottom:16px}
+.hero{background:linear-gradient(135deg,#ffe3f2,#f0d9ff);text-align:center;padding:56px 0}
+.brand{font-weight:700;color:var(--pink);letter-spacing:.5px;margin-bottom:10px}
+.te{font-size:1.1rem;margin:14px 0 22px;color:#5a2a66}
+.btn{display:inline-block;background:var(--pink);color:#fff;padding:14px 28px;border-radius:40px;font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
+.btn:hover{background:var(--plum)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--soft);border-radius:16px;padding:20px;border:1px solid #f3c6e0}
+.card h3{color:var(--pink);margin-bottom:6px}
+.ph{background:#f6dff0;border:2px dashed #d99bc6;border-radius:12px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.85rem;color:#8e2a8c;margin-bottom:10px;padding:8px}
+.alt{background:var(--soft)}
+ul.tick{list-style:none}
+ul.tick li{padding:8px 0 8px 32px;position:relative}
+ul.tick li:before{content:"✔";position:absolute;left:0;color:var(--pink);font-weight:700}
+.steps{counter-reset:s}
+.steps .card:before{counter-increment:s;content:counter(s);display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;border-radius:50%;background:var(--gold);font-weight:700;margin-bottom:8px}
+form{background:#fff;border:2px solid var(--pink);border-radius:18px;padding:24px;max-width:520px;margin:0 auto;text-align:left}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select{width:100%;padding:12px;border:1px solid #d9b3cc;border-radius:10px;font-size:1rem}
+form .btn{width:100%;margin-top:18px}
+small{color:#6b4a73}
+details{background:#fff;border:1px solid #f3c6e0;border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+footer{background:var(--ink);color:#e9d7ee;text-align:center;padding:28px 20px;font-size:.9rem}
+.ph-note{font-size:.8rem;color:#a0529b}
+.float{position:fixed;right:16px;bottom:16px;z-index:9}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">KIDS MAKEUP STUDIO · [CITY - USER TO FILL]</div>
+    <h1>Chinni Charitra:<br>mee papa face meeda oka charitra ni gurtu cheddam</h1>
+    <p class="te">చిన్ని చరిత్ర: మీ పాప ముఖం మీద ఒక చరిత్రను ఆవిష్కరిద్దాం</p>
+    <p style="max-width:620px;margin:0 auto 24px">Bhagat Singh, Alluri Sitarama Raju, Durga Devi, Bharatamata... Birthday, fancy dress, annual day ki mee chinnari ni andari kallu aakarshinche character ga marchandi. Age 1 nundi 15 varaku.</p>
+    <a class="btn" href="#bait">Free "Chinni Charitra" Look Checklist kavala?</a>
+  </div>
+</header>
+
+<!-- THEMES -->
+<section>
+  <div class="wrap">
+    <h2>Mee papa ki ye charitra kavali?</h2>
+    <div class="grid">
+      <div class="card"><div class="ph">[PHOTO: Bhagat Singh look - parent consent tho]</div><h3>Bhagat Singh</h3><p>Moustache, turban, dheera look.</p></div>
+      <div class="card"><div class="ph">[PHOTO: Alluri Sitarama Raju look]</div><h3>Alluri Sitarama Raju</h3><p>Tilak, vastram, viplava tejassu.</p></div>
+      <div class="card"><div class="ph">[PHOTO: Durga Devi look]</div><h3>Durga Devi</h3><p>Eye design, bindi, shakti roopam.</p></div>
+      <div class="card"><div class="ph">[PHOTO: Bharatamata look]</div><h3>Bharatamata</h3><p>Republic Day, Independence Day special.</p></div>
+      <div class="card"><div class="ph">[PHOTO: more themes - Jhansi Rani / Krishna etc.]</div><h3>[More themes - USER TO FILL]</h3><p>Birthday, fancy dress, stage, photoshoot.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BAIT -->
+<section class="alt" id="bait">
+  <div class="wrap" style="text-align:center">
+    <h2>Free: Chinni Charitra Look Checklist</h2>
+    <p style="max-width:640px;margin:0 auto 20px"><strong>[N] chinna vishayalu</strong> andaru gamaninchaka potaru. Prize raavadaniki costume kante <em>look</em> ekkuva mukhyam. Meeru ee checklist tho mee papa ki ye character baguntundo, makeup time plan, skin care tips telusukuntaru.</p>
+    <ul class="tick" style="display:inline-block;text-align:left;margin-bottom:24px">
+      <li>Mee papa age ki ye character sarigga untundi</li>
+      <li>Stage lights lo face dull kakunda undataniki [N] tips</li>
+      <li>Event roju ochhe time plan (20 minutes lo ready)</li>
+      <li>Kids ki baadha lekunda makeup chese jagrattalu</li>
+    </ul>
+    <br>
+    <form id="f">
+      <label for="nm">Mee peru</label>
+      <input id="nm" required placeholder="Amma peru">
+      <label for="ag">Papa / babu age</label>
+      <select id="ag"><option>1-3</option><option>4-6</option><option>7-10</option><option>11-15</option></select>
+      <label for="th">Ye character?</label>
+      <select id="th"><option>Bhagat Singh</option><option>Alluri Sitarama Raju</option><option>Durga Devi</option><option>Bharatamata</option><option>Birthday theme</option><option>Inka decide cheyyaledu</option></select>
+      <label for="dt">Event eppudu?</label>
+      <input id="dt" placeholder="e.g. Jan 26 school function">
+      <button class="btn" type="submit">WhatsApp lo free checklist pampandi</button>
+      <small>Checklist tho paatu, mee character ki 20-min free look-planning call kooda. Booking pressure ledu.</small>
+    </form>
+  </div>
+</section>
+
+<!-- HOW -->
+<section>
+  <div class="wrap">
+    <h2>Ela work avutundi</h2>
+    <div class="grid steps">
+      <div class="card"><h3>Checklist teesukondi</h3><p>WhatsApp lo free ga vastundi.</p></div>
+      <div class="card"><h3>20-min look call</h3><p>Mee papa age, face, event ki look plan.</p></div>
+      <div class="card"><h3>Next meeting lo options</h3><p>Makeup booking leda mee ee kala nerchukovadaniki coaching.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Nenu evaru</h2>
+    <p>[USER TO FILL: mee story, kids makeup lo experience, ela start chesaru, ippativaraku entha mandi kids ki chesaru (real number matrame).]</p>
+    <p class="ph-note">Ikkada real photos (parent consent tho) and testimonials pettandi. Invented testimonials vaddu.</p>
+  </div>
+</section>
+
+<!-- COACHING -->
+<section>
+  <div class="wrap">
+    <h2>Makeup nerchukovalani undaa? (Coaching)</h2>
+    <p style="margin-bottom:12px">Mothers and aspiring makeup artists kosam: kids themed makeup styles, different dresses ki look match cheyyadam, safe products ela vaadali.</p>
+    <p class="ph-note">Coaching details (batch dates, fee) next meeting lo cheptaru. Ee page lo price pettakandi.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Sandehalu</h2>
+    <details><summary>Skin safe aa?</summary><p>[USER TO CONFIRM: mee products brand and safety details. Patch test cheyyadam, allergy unte mundu cheppadam.]</p></details>
+    <details><summary>1 year papa ki cheyyagalara?</summary><p>[USER TO FILL: mee approach, parents tho kalisi.]</p></details>
+    <details><summary>Home visit unda?</summary><p>[USER TO FILL: avunu / ledu, area.]</p></details>
+  </div>
+</section>
+
+<footer>
+  Kids Makeup Studio · [Address / City - USER TO FILL] · Instagram: [USER TO FILL]<br>
+  Photos parents' written consent tho vaduthunnam.
+</footer>
+
+<a class="btn float" id="wa" href="#bait">WhatsApp</a>
+
+<script>
+// USER TO FILL: your WhatsApp number with country code, digits only (e.g. 91XXXXXXXXXX)
+var WA_NUMBER = "91XXXXXXXXXX";
+document.getElementById("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var m = "Namaste! Chinni Charitra Look Checklist kavali.%0A"+
+    "Peru: "+encodeURIComponent(nm.value)+"%0A"+
+    "Papa age: "+encodeURIComponent(ag.value)+"%0A"+
+    "Character: "+encodeURIComponent(th.value)+"%0A"+
+    "Event: "+encodeURIComponent(dt.value);
+  window.open("https://wa.me/"+WA_NUMBER+"?text="+m,"_blank");
+});
+document.getElementById("wa").href="https://wa.me/"+WA_NUMBER;
+</script>
+</body>
+</html>
