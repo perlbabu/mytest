@@ -80,6 +80,10 @@ th,td{border:1px solid #efc3dc;padding:10px 12px;text-align:left}th{background:#
 .slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .slot{background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;color:var(--ink)}
 .slot .tg{display:inline-block;background:#f1ecff;color:#5b3df5;font-weight:700;font-size:.78rem;padding:3px 10px;border-radius:999px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+.vid{position:relative;aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#7B2A8C,#C2185B);color:#fff;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;overflow:hidden;text-decoration:none}
+.vid .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);color:#4A1459;display:grid;place-items:center;font-size:1.3rem}
+.vid b{font-size:.92rem}.vid small{opacity:.9}
 /* faq */
 details{background:#fff;border:1px solid #f3c6e0;border-radius:12px;padding:14px 18px;margin:0 auto 10px;max-width:820px}
 summary{font-weight:700;cursor:pointer}details p{margin-top:8px}
@@ -231,12 +235,17 @@ footer{background:#2B1033;color:#cfc3f2;text-align:center;padding:26px 20px;font
 <!-- PROOF -->
 <section class="dark">
   <div class="wrap">
-    <h2>🏆 అమ్మలు ఏమంటున్నారు</h2>
+    <h2>🏆 అమ్మలు ఏమంటున్నారు, వీడియోలో చూడండి</h2>
     <p class="sec-sub">మీ Real Photos, Feedback ఇక్కడ పెట్టండి (తల్లిదండ్రుల అనుమతితో మాత్రమే).</p>
     <div class="slots">
       <div class="slot"><span class="tg">Case 1</span><p><b>[పాప వయసు · Character · Event]</b></p><p>[USER TO FILL: Before/After photo + అమ్మ Feedback]</p></div>
       <div class="slot"><span class="tg">Case 2</span><p><b>[పాప వయసు · Character · Event]</b></p><p>[USER TO FILL: Before/After photo + అమ్మ Feedback]</p></div>
       <div class="slot"><span class="tg">Case 3</span><p><b>[పాప వయసు · Character · Event]</b></p><p>[USER TO FILL: Before/After photo + అమ్మ Feedback]</p></div>
+    </div>
+    <div class="vids">
+      <a class="vid" href="#"><span class="play">▶</span><b>[USER TO FILL: వీడియో 1 టైటిల్]</b><small>అమ్మ Feedback · [Video link]</small></a>
+      <a class="vid" href="#"><span class="play">▶</span><b>[USER TO FILL: వీడియో 2 టైటిల్]</b><small>Makeup Timelapse · [Video link]</small></a>
+      <a class="vid" href="#"><span class="play">▶</span><b>[USER TO FILL: వీడియో 3 టైటిల్]</b><small>Stage Performance · [Video link]</small></a>
     </div>
   </div>
 </section>
