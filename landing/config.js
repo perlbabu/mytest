@@ -1,0 +1,8 @@
+// ===== USER TO FILL: ఒక్క చోట మార్చితే 3 pages లో అన్నిటిలో మారుతుంది =====
+var CFG = {
+  WA_NUMBER: "91XXXXXXXXXX",   // WhatsApp number with country code, digits only
+  DATE: "",                    // e.g. "శనివారం, 20 డిసెంబర్"
+  TIME: "",                    // e.g. "సాయంత్రం 7:00"
+  DURATION: "",                // e.g. "45 నిమిషాలు"
+  WEBHOOK: ""                  // optional: Google Apps Script / Formspree URL to store leads
+};
