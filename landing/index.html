@@ -3,244 +3,326 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chinni Charitra | Kids Makeup Studio - Bhagat Singh, Alluri, Durga Devi, Bharatamata looks</title>
-<meta name="description" content="Fancy dress, birthday and school function kids makeup. Free Chinni Charitra Look Checklist for mothers.">
+<title>చిన్ని చరిత్ర | FREE LIVE Kids Makeup Workshop for Mothers</title>
+<meta name="description" content="Bhagat Singh, Alluri Sitarama Raju, Durga Devi, Bharatamata looks for kids. FREE LIVE workshop for mothers + 3 free gifts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800;900&family=Noto+Sans+Telugu:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--pink:#d6247d;--plum:#8e2a8c;--soft:#fff0f8;--gold:#f2b632;--ink:#2b1033;--wa:#1faa59}
+:root{--bg:#1a0f3d;--bg2:#2a1866;--pink:#ff5ca8;--gold:#ffc24a;--soft:#fff3fa;--ink:#1a0f3d;--sub:#5d4a7a;--wa:#1faa59}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Telugu",sans-serif;color:var(--ink);background:#fff;line-height:1.6;padding-bottom:70px}
+body{font-family:"Noto Sans Telugu",Poppins,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;padding:96px 0 74px}
 .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-section{padding:52px 0}
-h1{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.18;color:var(--plum)}
-h2{font-size:clamp(1.4rem,3.6vw,2.1rem);color:var(--plum);margin-bottom:14px;line-height:1.25}
-h3{color:var(--pink);margin-bottom:6px}
+section{padding:54px 0}
+section.dark,header.dark{background:linear-gradient(160deg,var(--bg),var(--bg2));color:#fff}
+section.alt{background:var(--soft)}
+h1,h2,h3{font-family:"Noto Sans Telugu",Poppins,sans-serif;line-height:1.3}
+h2{font-size:clamp(1.4rem,3.8vw,2.1rem);text-align:center;margin-bottom:8px;font-weight:800}
+.dark h2{color:#fff}
+.sec-sub{text-align:center;color:var(--sub);font-weight:600;margin-bottom:26px}
+.dark .sec-sub{color:#e0d6ff}
 .center{text-align:center}
-.hero{background:linear-gradient(135deg,#ffe3f2,#f0d9ff);text-align:center;padding:40px 0 52px}
-.banner{width:100%;max-width:1000px;border-radius:18px;box-shadow:0 8px 28px rgba(142,42,140,.25);margin-bottom:28px}
-.brand{font-weight:700;color:var(--pink);letter-spacing:.6px;margin-bottom:10px;font-size:.9rem}
-.te{font-size:1.15rem;margin:14px 0 18px;color:#5a2a66}
-.sub{max-width:660px;margin:0 auto 24px;font-size:1.05rem}
-.btn{display:inline-block;background:var(--pink);color:#fff;padding:15px 30px;border-radius:40px;font-weight:700;text-decoration:none;border:0;font-size:1.05rem;cursor:pointer;box-shadow:0 6px 16px rgba(214,36,125,.35);transition:.2s}
-.btn:hover{background:var(--plum);transform:translateY(-2px)}
-.btn.wa{background:var(--wa);box-shadow:0 6px 16px rgba(31,170,89,.35)}
-.badge{display:inline-block;background:var(--gold);color:#4a2b00;font-weight:700;border-radius:20px;padding:6px 16px;margin-bottom:16px;font-size:.9rem}
-.timer{display:flex;gap:10px;justify-content:center;margin:18px 0 6px}
-.timer div{background:#fff;border-radius:12px;padding:8px 14px;min-width:66px;border:1px solid #f0c0dd}
-.timer b{display:block;font-size:1.5rem;color:var(--pink)}
-.timer span{font-size:.75rem;color:#6b4a73}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
-.card{background:var(--soft);border-radius:16px;padding:20px;border:1px solid #f3c6e0}
-.theme .ph{height:140px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:3rem;margin-bottom:12px;color:#fff}
-.t1{background:linear-gradient(135deg,#ff9933,#ffffff 50%,#138808);color:#333!important}
-.t2{background:linear-gradient(135deg,#7a4b1f,#c9893f)}
-.t3{background:linear-gradient(135deg,#c1121f,#f2b632)}
-.t4{background:linear-gradient(135deg,#ff9933,#d6247d 55%,#138808)}
-.t5{background:linear-gradient(135deg,#d6247d,#8e2a8c)}
-.alt{background:var(--soft)}
-ul.tick{list-style:none}
-ul.tick li{padding:8px 0 8px 34px;position:relative}
-ul.tick li:before{content:"✔";position:absolute;left:0;color:var(--pink);font-weight:700}
-ul.cross li:before{content:"✘";color:#b00020}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.steps{counter-reset:s}
-.steps .card:before{counter-increment:s;content:counter(s);display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;background:var(--gold);font-weight:700;margin-bottom:8px}
-form{background:#fff;border:2px solid var(--pink);border-radius:18px;padding:24px;max-width:520px;margin:20px auto 0;text-align:left;box-shadow:0 10px 30px rgba(214,36,125,.15)}
-label{display:block;font-weight:600;margin:12px 0 4px}
-input,select{width:100%;padding:13px;border:1px solid #d9b3cc;border-radius:10px;font-size:1rem;background:#fff}
+/* nav + topbar */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(26,15,61,.96);display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#fff}
+.nav .brand{font-weight:800;font-size:.95rem}.nav .brand b{color:var(--gold)}
+.topbar{position:fixed;top:52px;left:0;right:0;z-index:19;background:var(--pink);color:#fff;text-align:center;font-size:.82rem;font-weight:700;padding:5px 8px}
+.btn{display:inline-block;background:linear-gradient(90deg,#ff7a1a,#ff5ca8);color:#fff;padding:14px 28px;border-radius:999px;font-weight:800;text-decoration:none;border:0;font-size:1.02rem;cursor:pointer;box-shadow:0 8px 22px rgba(255,92,168,.45);transition:.2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{padding:8px 16px;font-size:.85rem}
+.btn.wa{background:var(--wa);box-shadow:0 8px 22px rgba(31,170,89,.4)}
+.btn small{display:block;font-size:.74rem;font-weight:600;opacity:.95}
+/* hero */
+.hero{text-align:center;padding:30px 0 50px}
+.banner{width:100%;max-width:980px;border-radius:18px;border:3px solid #fff;box-shadow:0 12px 34px rgba(0,0,0,.4);margin-bottom:22px}
+.opb{display:inline-block;padding:9px 22px;border:2px solid rgba(255,194,74,.6);border-radius:999px;background:rgba(255,194,74,.1);font-family:Poppins,sans-serif;font-weight:800;color:var(--gold);letter-spacing:.04em;margin-bottom:16px;font-size:clamp(.78rem,3vw,1.05rem)}
+.hero h1{font-size:clamp(1.55rem,4.6vw,2.7rem);font-weight:800;max-width:860px;margin:0 auto 12px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{max-width:700px;margin:0 auto 14px;color:#f0e8ff;font-size:1.05rem}
+.forline{display:inline-block;margin:6px 4px;font-weight:700;color:#ffd27a;background:rgba(255,255,255,.08);border:1px dashed rgba(255,210,122,.5);padding:6px 14px;border-radius:999px;font-size:.9rem}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px 0}
+.meta div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:8px 16px;min-width:110px}
+.meta small{display:block;color:#ffd27a;font-size:.72rem;font-weight:700}
+.gifts{max-width:720px;margin:26px auto 0;background:rgba(255,255,255,.07);border:2px dashed rgba(255,194,74,.5);border-radius:16px;padding:16px 20px;text-align:left}
+.gifts h3{color:var(--gold);margin-bottom:6px}
+.gifts li{list-style:none;padding:4px 0}
+.cd{display:flex;justify-content:center;gap:12px;margin:24px 0 4px}
+.cd div{width:76px;height:76px;border-radius:50%;border:3px solid var(--pink);display:grid;place-items:center;align-content:center}
+.cd b{font-size:1.45rem;line-height:1;font-family:Poppins,sans-serif}.cd span{font-size:.65rem;opacity:.85}
+/* pain */
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;max-width:880px;margin:0 auto 20px}
+.pain{background:#fff;border:2px solid #f3c6e0;border-radius:14px;padding:14px 16px;display:flex;gap:12px;cursor:pointer;user-select:none}
+.pain i{flex:0 0 26px;height:26px;border:2px solid var(--pink);border-radius:7px;display:grid;place-items:center;font-style:normal;color:#fff;font-weight:900}
+.pain.on{background:#ffe5f2;border-color:var(--pink)}.pain.on i{background:var(--pink)}
+.notalone{font-weight:800;font-size:1.2rem;color:var(--bg2);margin:18px 0 6px}
+/* cards */
+.bens{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.ben{flex:1 1 190px;max-width:230px;background:linear-gradient(160deg,var(--bg2),var(--bg));color:#fff;border-radius:18px;padding:22px 16px;text-align:center}
+.ben .bi{font-size:2rem}.ben h3{color:var(--gold);margin:8px 0 6px;font-size:1.05rem}.ben p{font-size:.92rem;color:#e9e3ff}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:880px;margin:0 auto 20px}
+.vs>div{border-radius:16px;padding:18px 20px}
+.vs .b{background:#fff0f0;border:2px solid #ffc6c6}.vs .a{background:#effaf2;border:2px solid #b7e3c4}
+.vs h3{margin-bottom:8px}.vs li{list-style:none;padding:5px 0}
+@media(max-width:700px){.vs{grid-template-columns:1fr}}
+.secrets{max-width:820px;margin:0 auto}
+.secret{display:flex;gap:16px;background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;border-left:6px solid var(--pink);box-shadow:0 6px 18px rgba(42,24,102,.08);color:var(--ink)}
+.secret .n{flex:0 0 46px;height:46px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-weight:900;font-size:1.3rem}
+.secret .tag{font-size:.75rem;font-weight:800;color:var(--pink)}
+.secret h3{margin:2px 0 4px}
+/* themes */
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.theme{background:#fff;border:1px solid #f3c6e0;border-radius:16px;padding:14px;text-align:center}
+.theme .ph{height:130px;border-radius:12px;display:grid;place-items:center;font-size:3rem;margin-bottom:10px;color:#fff}
+.t1{background:linear-gradient(135deg,#ff9933,#fff 50%,#138808)}.t2{background:linear-gradient(135deg,#7a4b1f,#c9893f)}.t3{background:linear-gradient(135deg,#c1121f,#f2b632)}.t4{background:linear-gradient(135deg,#ff9933,#d6247d 55%,#138808)}.t5{background:linear-gradient(135deg,#d6247d,#8e2a8c)}
+.theme h3{color:var(--pink)}
+table{width:100%;border-collapse:collapse;max-width:760px;margin:24px auto 0;background:#fff}
+th,td{border:1px solid #efc3dc;padding:10px 12px;text-align:left}th{background:#ffdff0}
+/* placeholders */
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.slot{background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;color:var(--ink)}
+.slot .tg{display:inline-block;background:#f1ecff;color:#5b3df5;font-weight:700;font-size:.78rem;padding:3px 10px;border-radius:999px}
+/* faq */
+details{background:#fff;border:1px solid #f3c6e0;border-radius:12px;padding:14px 18px;margin:0 auto 10px;max-width:820px}
+summary{font-weight:700;cursor:pointer}details p{margin-top:8px}
+/* form */
+.final{background:linear-gradient(160deg,var(--bg2),var(--bg));color:#fff;text-align:center}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:24px;max-width:500px;margin:22px auto 0;text-align:left;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input,select{width:100%;padding:13px;border:1px solid #d9b3cc;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff}
 form .btn{width:100%;margin-top:18px}
-small{color:#6b4a73;display:block;margin-top:10px}
-details{background:#fff;border:1px solid #f3c6e0;border-radius:12px;padding:14px 18px;margin-bottom:10px}
-summary{font-weight:600;cursor:pointer}
-details p{margin-top:8px}
-.ph-box{background:#fff;border:2px dashed #d99bc6;border-radius:12px;padding:16px;color:#8e2a8c;font-size:.9rem}
-footer{background:var(--ink);color:#e9d7ee;text-align:center;padding:30px 20px;font-size:.9rem}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #f0c0dd;padding:10px 16px;display:flex;gap:10px;justify-content:center;z-index:10}
-.sticky .btn{padding:11px 20px;font-size:.95rem}
-.quote{font-size:1.2rem;font-style:italic;color:var(--plum);text-align:center;max-width:680px;margin:0 auto}
+form small{display:block;margin-top:10px;color:var(--sub);text-align:center}
+.disc{max-width:820px;margin:18px auto 0;font-size:.82rem;color:#cfc3f2}
+footer{background:#0f0826;color:#cfc3f2;text-align:center;padding:26px 20px;font-size:.85rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #f0c0dd;padding:10px 14px;display:flex;gap:10px;justify-content:center;z-index:20}
+.sticky .btn{padding:11px 18px;font-size:.92rem}
 </style>
 </head>
 <body>
 
+<div class="nav"><div class="brand">Kids Makeup <b>Studio</b></div><a href="#register" class="btn sm">FREE Register →</a></div>
+<div class="topbar">● FREE LIVE Workshop · <span class="js-date">[తేదీ]</span> · <span class="js-time">[టైమ్]</span> · <span class="js-dur">[నిమిషాలు]</span> · Zoom/Google Meet · తెలుగు</div>
+
 <!-- HERO -->
-<header class="hero">
+<header class="hero dark">
   <div class="wrap">
     <img class="banner" src="banner.jpg" alt="Kids Makeup Studio - Little Faces, Beautiful Creations">
-    <div class="badge">Republic Day (Jan 26) look slots: limited</div>
-    <h1>Chinni Charitra:<br>mee papa face meeda oka charitra ni gurtu cheddam</h1>
-    <p class="te">చిన్ని చరిత్ర: మీ పాప ముఖం మీద ఒక చరిత్రను ఆవిష్కరిద్దాం</p>
-    <p class="sub">Bhagat Singh, Alluri Sitarama Raju, Durga Devi, Bharatamata... Birthday, fancy dress, annual day lo mee chinnari ni andari kallu aakarshinche character ga marchandi. Age 1 nundi 15 varaku.</p>
-    <a class="btn" href="#bait">Free "Chinni Charitra" Look Checklist kavala?</a>
-    <div class="timer" id="timer" aria-label="Days to Republic Day"></div>
-    <small style="text-align:center">Republic Day ki migilina time</small>
+    <div class="opb">చిన్ని చరిత్ర · Kids Makeup Workshop for Mothers</div>
+    <h1>మీ పాప స్టేజ్ మీద అడుగుపెట్టగానే, అందరూ అడగాలి: <em>“ఈ లుక్ ఎవరు చేశారు?”</em></h1>
+    <p class="lead">Bhagat Singh, అల్లూరి సీతారామరాజు, దుర్గాదేవి, భారతమాత... Birthday, Fancy Dress, Annual Day లో మీ చిన్నారి ముఖం మీద ఒక చరిత్ర. 1 నుండి 15 ఏళ్ల పిల్లల కోసం.</p>
+    <div>
+      <span class="forline">✅ Makeup గురించి ఏమీ తెలియకపోయినా</span>
+      <span class="forline">✅ Costume ఇంకా కొనకపోయినా</span>
+      <span class="forline">✅ Event కి కొన్ని రోజులే ఉన్నా</span>
+    </div>
+    <h2 style="margin:26px 0 4px;font-size:clamp(1.15rem,3.2vw,1.6rem)">FREE LIVE Workshop: మీ పాపని Stage Star చేసే Look Secrets</h2>
+    <div class="meta">
+      <div><small>తేదీ</small><span class="js-date">[తేదీ]</span></div>
+      <div><small>టైమ్</small><span class="js-time">[టైమ్]</span></div>
+      <div><small>భాష</small>తెలుగు</div>
+      <div><small>Live On</small>Zoom / Meet</div>
+    </div>
+    <a class="btn" href="#register">● అవును! నా Free Seat Book చేయండి →<small>పూర్తిగా FREE · ఒక్క రూపాయి కూడా లేదు</small></a>
+    <div class="cd" id="cd"></div>
+    <small style="color:#ffd27a;font-weight:700">Republic Day కి మిగిలిన సమయం</small>
+    <div class="gifts">
+      <h3>🎁 Workshop తో పాటు 3 FREE Gifts</h3>
+      <ul>
+        <li>🎁 Gift 1: చిన్ని చరిత్ర Look Checklist (7 తప్పులు + Fix)</li>
+        <li>🎁 Gift 2: Age-wise Character Guide (1–15 ఏళ్లు)</li>
+        <li>🎁 Gift 3: Event రోజు 20-నిమిషాల Plan</li>
+      </ul>
+      <small><a href="checklist.html" style="color:#ffd27a">Gifts ఇప్పుడే Preview చూడండి →</a></small>
+    </div>
   </div>
 </header>
 
-<!-- SECRET DESIRE -->
+<!-- PAIN -->
+<section class="alt">
+  <div class="wrap center">
+    <h2>😟 నిజం చెప్పండి: ఇవి మీకు జరుగుతున్నాయా?</h2>
+    <p class="sec-sub">మీకు సరిపోయేవి Tick చేయండి 👇</p>
+    <div class="pains" id="pains">
+      <div class="pain"><i></i><span>Costume కి చాలా ఖర్చు చేశాం, కానీ stage lights లో ముఖం dull గా కనిపిస్తుందేమో అని భయం</span></div>
+      <div class="pain"><i></i><span>Event రోజు ఉదయం makeup కోసం hurry, పాప ఏడుస్తుంది</span></div>
+      <div class="pain"><i></i><span>ఏ character పాప వయసుకి సరిపోతుందో తెలియదు</span></div>
+      <div class="pain"><i></i><span>Skin కి safe గా ఏ products వాడాలి అనే సందేహం</span></div>
+      <div class="pain"><i></i><span>Bhagat Singh, అల్లూరి లాంటి looks లో ఏం చేయాలో తెలియదు</span></div>
+      <div class="pain"><i></i><span>Photos లో look సరిగా రాదేమో అని ఆందోళన</span></div>
+    </div>
+    <p class="notalone">ఒక్కటి Tick చేసినా, మీరు ఒంటరి కాదు.</p>
+    <p style="margin-bottom:18px">ఈ Workshop సరిగ్గా ఈ సమస్యలని Fix చేయడానికే Design చేశాం.</p>
+    <a class="btn" href="#register">● నా Free Seat Book చేయండి →<small>పూర్తిగా FREE · Live మాత్రమే</small></a>
+  </div>
+</section>
+
+<!-- BENEFITS -->
 <section>
   <div class="wrap">
-    <p class="quote">"Stage meeda mee papa entry ivvagane, andaru 'ee look evaru chesaru?' ani adagadam"<br><small style="margin-top:8px">Idi prathi talli korukune oka chinna garvam.</small></p>
+    <h2>🎯 ఈ Workshop మీకు ఏమి అందిస్తుంది?</h2>
+    <p class="sec-sub">Confidence, Skills, మరియు మీ పాప Stage Star అవ్వడానికి ఒక Clear Plan.</p>
+    <div class="bens">
+      <div class="ben"><div class="bi">🌟</div><h3>Stage మీద ప్రత్యేకత</h3><p>అందరి కళ్లు మీ పాప మీదే.</p></div>
+      <div class="ben"><div class="bi">⏰</div><h3>20 నిమిషాల Plan</h3><p>Event రోజు hurry లేకుండా.</p></div>
+      <div class="ben"><div class="bi">🧴</div><h3>Skin Safety</h3><p>పిల్లల skin కి జాగ్రత్తలు.</p></div>
+      <div class="ben"><div class="bi">📸</div><h3>Photos లో కూడా</h3><p>Camera లో కూడా అందంగా.</p></div>
+      <div class="ben"><div class="bi">👩‍👧</div><h3>Proud Mom Moment</h3><p>“ఈ look ఎవరు చేశారు?” అని అడిగే క్షణం.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFFERENT -->
+<section class="dark">
+  <div class="wrap">
+    <h2>🧩 ఈ Workshop ఎందుకు Different?</h2>
+    <p class="sec-sub">Costume మాత్రమే కాదు, Look ప్రైజ్ దాకా తీసుకెళ్తుంది.</p>
+    <div class="vs" style="color:var(--ink)">
+      <div class="b"><h3>ఇప్పుడు 📉</h3><ul>
+        <li>😟 Costume ఒక్కటే చూసి నిర్ణయం</li>
+        <li>😟 Event రోజు ఉదయం Rush</li>
+        <li>😟 Character కి ముఖం match కాదు</li>
+        <li>😟 Skin గురించి సందేహం</li></ul></div>
+      <div class="a"><h3>Workshop తర్వాత 📈</h3><ul>
+        <li>🏆 Character + Look ముందే Plan</li>
+        <li>🏆 20 నిమిషాల Time Plan</li>
+        <li>🏆 వయసుకి, ముఖానికి సరిపోయే Design</li>
+        <li>🏆 Safe గా Apply & Remove</li></ul></div>
+    </div>
+    <p class="center" style="font-weight:800;color:var(--gold)">మీరు Information మాత్రమే కాదు, మీ పాపకి ఒక Look Plan తీసుకెళ్తారు.</p>
+    <p class="center" style="margin-top:20px"><a class="btn" href="#register">● నా Free Seat Book చేయండి →</a></p>
+  </div>
+</section>
+
+<!-- 3 SECRETS -->
+<section class="alt">
+  <div class="wrap">
+    <h2>ఈ Workshop లో మీరు నేర్చుకునే 3 Secrets</h2>
+    <p class="sec-sub">Makeup artist అవ్వాల్సిన అవసరం లేదు. సరైన నిర్ణయాలు తీసుకుంటే చాలు.</p>
+    <div class="secrets">
+      <div class="secret"><div class="n">1</div><div><div class="tag">SECRET #1</div><h3>🧭 పాప వయసుకి, ముఖానికి సరిపోయే Character ఏది?</h3><p>Costume కొనే ముందే Character, Look నిర్ణయించే పద్ధతి.</p></div></div>
+      <div class="secret"><div class="n">2</div><div><div class="tag">SECRET #2</div><h3>💡 Stage Lights లో ముఖం Clear గా కనిపించే Look</h3><p>Eyes, eyebrows, lips లో చేసే చిన్న మార్పులు, Photos లో కూడా తేడా.</p></div></div>
+      <div class="secret"><div class="n">3</div><div><div class="tag">SECRET #3</div><h3>⏰ Event రోజు 20-నిమిషాల Plan</h3><p>Hurry లేకుండా, పాప comfortable గా ఉండేలా, safe గా remove చేసే పద్ధతి.</p></div></div>
+    </div>
+    <p class="center" style="margin-top:20px"><a class="btn" href="#register">● ఈ 3 Secrets నేర్చుకుంటా: FREE →</a></p>
   </div>
 </section>
 
 <!-- THEMES -->
-<section class="alt">
-  <div class="wrap">
-    <h2 class="center">Mee papa ki ye charitra kavali?</h2>
-    <p class="center" style="margin-bottom:22px">Age 1 nundi 15 varaku, prathi character ki age ki tagga look.</p>
-    <div class="grid">
-      <div class="card theme"><div class="ph t1">🇮🇳</div><h3>Bhagat Singh</h3><p>Moustache shape, turban, dheera look. Babu ki, papa ki kuda.</p></div>
-      <div class="card theme"><div class="ph t2">🏹</div><h3>Alluri Sitarama Raju</h3><p>Tilak, vastram, viplava tejassu. Telugu vaari garvam.</p></div>
-      <div class="card theme"><div class="ph t3">🔱</div><h3>Durga Devi</h3><p>Eye design, bindi, shakti roopam. Dasara, stage, photoshoot.</p></div>
-      <div class="card theme"><div class="ph t4">🌸</div><h3>Bharatamata</h3><p>Republic Day, Independence Day special.</p></div>
-      <div class="card theme"><div class="ph t5">🎂</div><h3>Birthday &amp; Fancy Dress</h3><p>Princess, Krishna, animals, cartoon looks. [More themes: USER TO FILL]</p></div>
-    </div>
-    <p class="ph-box" style="margin-top:20px">Photo gallery: mee real kids makeup photos ikkada pettandi (parents' written consent tho). Banner lo unna photos ee ippude vaadochu.</p>
-  </div>
-</section>
-
-<!-- BAIT -->
-<section id="bait">
-  <div class="wrap center">
-    <div class="badge">100% free</div>
-    <h2>Chinni Charitra Look Checklist<br>7 thappulu prathi talli chestundi</h2>
-    <p class="sub">Prize raavadaniki costume kante <em>look</em> ekkuva mukhyam. Ee checklist lo mee papa age ki ye character sarigga untundo, stage lights lo face dull kakunda ela, event roju time plan, and skin safety telusukuntaru.</p>
-    <div class="two" style="text-align:left;max-width:760px;margin:0 auto">
-      <div><h3>Ee checklist lo:</h3>
-      <ul class="tick">
-        <li>7 common thappulu (peru matrame ikkada, details checklist lo)</li>
-        <li>Age wise character selection guide</li>
-        <li>Event roju 20-minute time plan</li>
-        <li>Kids skin safety jagrattalu</li>
-      </ul></div>
-      <div><h3>Bonus:</h3>
-      <ul class="tick">
-        <li>Free 20-min WhatsApp / video look-planning call</li>
-        <li>Mee papa ki ye look baguntundo clear idea</li>
-        <li>Booking pressure ledu</li>
-      </ul></div>
-    </div>
-    <form id="f">
-      <label for="nm">Mee peru</label>
-      <input id="nm" required placeholder="Amma peru">
-      <label for="ag">Papa / babu age</label>
-      <select id="ag"><option>1-3 years</option><option>4-6 years</option><option>7-10 years</option><option>11-15 years</option></select>
-      <label for="th">Ye character?</label>
-      <select id="th"><option>Bhagat Singh</option><option>Alluri Sitarama Raju</option><option>Durga Devi</option><option>Bharatamata</option><option>Birthday theme</option><option>Inka decide cheyyaledu</option></select>
-      <label for="dt">Event eppudu?</label>
-      <input id="dt" placeholder="e.g. Jan 26 school function">
-      <button class="btn wa" type="submit">WhatsApp lo free checklist pampandi</button>
-      <small>Spam ledu. Checklist tho paatu, mee character ki free look-planning call.</small>
-    </form>
-    <p style="margin-top:18px"><a href="checklist.html" style="color:var(--pink);font-weight:600">Checklist ippude online lo chudandi</a></p>
-  </div>
-</section>
-
-<!-- WHY LOOK MATTERS -->
-<section class="alt">
-  <div class="wrap">
-    <h2 class="center">Costume okkate saripodu</h2>
-    <div class="two">
-      <div class="card"><h3>Idi jarugutundi</h3>
-      <ul class="tick ul cross">
-        <li>Costume ki chala kharchu, kani face stage lights lo dull ga kanipistundi</li>
-        <li>Makeup ki chala time, papa vissugu vachi edustundi</li>
-        <li>Character ki face match ayyaka, judges gamaninchaka potaru</li>
-      </ul></div>
-      <div class="card"><h3>Chinni Charitra tho</h3>
-      <ul class="tick">
-        <li>Character ki tagga look, papa age ki tagga design</li>
-        <li>Kids ki comfortable ga, short time lo ready</li>
-        <li>Photos lo kuda baaga kanipinche look</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<!-- HOW -->
 <section>
   <div class="wrap">
-    <h2 class="center">Ela work avutundi</h2>
-    <div class="grid steps">
-      <div class="card"><h3>Checklist teesukondi</h3><p>WhatsApp lo free ga vastundi.</p></div>
-      <div class="card"><h3>20-min look call</h3><p>Mee papa age, face, event ki look plan. Pure advice, pitch ledu.</p></div>
-      <div class="card"><h3>Meeru decide cheyyandi</h3><p>Makeup booking kavala, leda meeru nerchukovalante coaching. Anta mee ishtam.</p></div>
+    <h2>మీ పాపకి ఏ చరిత్ర కావాలి?</h2>
+    <p class="sec-sub">ప్రతి Character కి, వయసుకి తగ్గ Look.</p>
+    <div class="themes">
+      <div class="theme"><div class="ph t1">🇮🇳</div><h3>Bhagat Singh</h3><p>మీసం, turban, ధైర్యం.</p></div>
+      <div class="theme"><div class="ph t2">🏹</div><h3>అల్లూరి సీతారామరాజు</h3><p>తిలకం, వస్త్రం, విప్లవ తేజస్సు.</p></div>
+      <div class="theme"><div class="ph t3">🔱</div><h3>దుర్గాదేవి</h3><p>Eye design, బొట్టు, శక్తి రూపం.</p></div>
+      <div class="theme"><div class="ph t4">🌸</div><h3>భారతమాత</h3><p>Republic Day, Independence Day Special.</p></div>
+      <div class="theme"><div class="ph t5">🎂</div><h3>Birthday & Fancy Dress</h3><p>Princess, కృష్ణుడు, cartoons. [మరిన్ని: USER TO FILL]</p></div>
+    </div>
+    <table>
+      <tr><th>వయసు</th><th>ఏది బాగుంటుంది</th></tr>
+      <tr><td>1 – 3</td><td>చాలా Simple: బొట్టు, తిలకం, చిన్న design.</td></tr>
+      <tr><td>4 – 6</td><td>దుర్గాదేవి, భారతమాత, కృష్ణుడు లాంటి Simple Characters.</td></tr>
+      <tr><td>7 – 10</td><td>అల్లూరి, Bhagat Singh: మీసం, తిలకం, Expression.</td></tr>
+      <tr><td>11 – 15</td><td>Detailed Looks: Stage, Dance, Photoshoot.</td></tr>
+    </table>
+    <p class="center" style="margin-top:10px;font-size:.85rem;color:var(--sub)">ఇది సాధారణ Guide మాత్రమే. పాప ముఖం, Skin, Event ని బట్టి Final Look నిర్ణయిస్తాం.</p>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="dark">
+  <div class="wrap">
+    <h2>🏆 అమ్మలు ఏమంటున్నారు</h2>
+    <p class="sec-sub">మీ Real Photos, Feedback ఇక్కడ పెట్టండి (తల్లిదండ్రుల అనుమతితో మాత్రమే).</p>
+    <div class="slots">
+      <div class="slot"><span class="tg">Case 1</span><p><b>[పాప వయసు · Character · Event]</b></p><p>[USER TO FILL: Before/After photo + అమ్మ Feedback]</p></div>
+      <div class="slot"><span class="tg">Case 2</span><p><b>[పాప వయసు · Character · Event]</b></p><p>[USER TO FILL: Before/After photo + అమ్మ Feedback]</p></div>
+      <div class="slot"><span class="tg">Case 3</span><p><b>[పాప వయసు · Character · Event]</b></p><p>[USER TO FILL: Before/After photo + అమ్మ Feedback]</p></div>
     </div>
   </div>
 </section>
 
-<!-- STORY -->
+<!-- ABOUT + COACHING -->
 <section class="alt">
   <div class="wrap">
-    <h2>Nenu evaru</h2>
-    <p class="ph-box">[USER TO FILL: mee peru, kids makeup lo experience, ela start chesaru, ippativaraku entha mandi kids ki chesaru (real number matrame). Mee photo kuda pettandi.]</p>
-    <h2 style="margin-top:32px">Amma lu emantaru</h2>
-    <p class="ph-box">[USER TO FILL: real testimonials, mothers permission tho. Invented testimonials pettakandi.]</p>
-  </div>
-</section>
-
-<!-- COACHING -->
-<section>
-  <div class="wrap">
-    <h2>Makeup nerchukovalani undaa? Kids Makeup Coaching</h2>
-    <p style="margin-bottom:14px">Mothers ki, aspiring makeup artists ki: kids themed makeup styles, different dresses ki look match cheyyadam, skin-safe ga ela cheyyali, event bookings ela techukovali.</p>
-    <a class="btn" href="#bait">Mundu free checklist teesukondi, coaching gurinchi call lo cheptanu</a>
+    <h2>మీ Host గురించి</h2>
+    <div class="slot" style="max-width:820px;margin:0 auto 26px"><p>[USER TO FILL: మీ పేరు, Kids Makeup లో Experience, ఎలా మొదలుపెట్టారు, ఇప్పటివరకు ఎంతమంది పిల్లలకి చేశారు (నిజమైన Number మాత్రమే), మీ Photo]</p></div>
+    <h2 style="font-size:clamp(1.2rem,3vw,1.6rem)">Makeup నేర్చుకోవాలని ఉందా? Kids Makeup Coaching</h2>
+    <p class="sec-sub" style="max-width:700px;margin:0 auto">అమ్మలకి, Aspiring Makeup Artists కి: Themed Looks, వేరే వేరే Dresses కి Match చేయడం, Skin-safe గా చేయడం. వివరాలు Workshop తర్వాత చెబుతాం.</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="alt">
+<section>
   <div class="wrap">
-    <h2>Sandehalu</h2>
-    <details><summary>Checklist nijanga free aa?</summary><p>Avunu, pure ga free. Card details avasaram ledu.</p></details>
-    <details><summary>Skin safe aa?</summary><p>[USER TO CONFIRM: mee products brand peru, safety details. Prathi papa ki mundu patch test chestanu ani rayochu, meeru cheste matrame.]</p></details>
-    <details><summary>1 year papa ki cheyyagalara?</summary><p>[USER TO FILL: mee approach, parents tho kalisi.]</p></details>
-    <details><summary>Home visit unda?</summary><p>[USER TO FILL: avunu / ledu, area.]</p></details>
-    <details><summary>Boys ki kuda aa?</summary><p>Avunu. Bhagat Singh, Alluri, Krishna lanti looks babu lu ki kuda.</p></details>
+    <h2>సందేహాలు</h2>
+    <p class="sec-sub">&nbsp;</p>
+    <details><summary>Workshop నిజంగా FREE నా?</summary><p>అవును, పూర్తిగా FREE. Card details అవసరం లేదు.</p></details>
+    <details><summary>Live లో రాలేకపోతే?</summary><p>[USER TO FILL: Replay ఇస్తారా లేదా అని రాయండి.]</p></details>
+    <details><summary>Makeup గురించి ఏమీ తెలియదు, పర్వాలేదా?</summary><p>పర్వాలేదు. Beginners కోసమే Design చేశాం.</p></details>
+    <details><summary>Skin కి Safe నా?</summary><p>[USER TO CONFIRM: మీ products brand, safety details. Patch test చేస్తామని రాయొచ్చు, మీరు చేస్తే మాత్రమే.]</p></details>
+    <details><summary>1 ఏళ్ల పాపకి చేయగలరా?</summary><p>[USER TO FILL: మీ approach, తల్లిదండ్రులతో కలిసి.]</p></details>
+    <details><summary>అబ్బాయిలకి కూడానా?</summary><p>అవును. Bhagat Singh, అల్లూరి, కృష్ణుడు లాంటి Looks అబ్బాయిలకి కూడా.</p></details>
   </div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="center">
+<section class="final" id="register">
   <div class="wrap">
-    <h2>Mee papa charitra ni gurtu cheyyadaniki ready aa?</h2>
-    <p class="sub">Free checklist teesukondi. Mee event ki look plan cheddam.</p>
-    <a class="btn wa" id="wa2" href="#">WhatsApp lo matladandi</a>
+    <h2>మీ పాప చరిత్ర ని గుర్తు చేయడానికి Ready నా?</h2>
+    <p class="sec-sub">Seats పరిమితం <span style="opacity:.8">[N seats: USER TO CONFIRM]</span> · Free Gifts తో పాటు</p>
+    <form id="f">
+      <label for="nm">మీ పేరు</label>
+      <input id="nm" required placeholder="అమ్మ పేరు">
+      <label for="ph">WhatsApp Number</label>
+      <input id="ph" type="tel" inputmode="numeric" required placeholder="10-digit number">
+      <label for="ag">పాప / బాబు వయసు</label>
+      <select id="ag"><option>1-3 ఏళ్లు</option><option>4-6 ఏళ్లు</option><option>7-10 ఏళ్లు</option><option>11-15 ఏళ్లు</option></select>
+      <label for="th">ఏ Character?</label>
+      <select id="th"><option>Bhagat Singh</option><option>అల్లూరి సీతారామరాజు</option><option>దుర్గాదేవి</option><option>భారతమాత</option><option>Birthday Theme</option><option>ఇంకా నిర్ణయించలేదు</option></select>
+      <label for="dt">Event ఎప్పుడు?</label>
+      <input id="dt" placeholder="ఉదా: Jan 26 School Function">
+      <button class="btn wa" type="submit">WhatsApp లో నా Free Seat Confirm చేయండి →</button>
+      <small>Zoom/Meet link, 3 Free Gifts WhatsApp లో వస్తాయి.</small>
+    </form>
+    <p class="disc">Workshop లోని సలహాలు సాధారణ మార్గదర్శకాలు మాత్రమే. Prize / Results గ్యారంటీ కాదు; అవి పాప, Event, Judges పై ఆధారపడతాయి. Skin సమస్యలు ఉంటే డాక్టర్ ని సంప్రదించండి. Photos తల్లిదండ్రుల Written Consent తో మాత్రమే వాడతాం.</p>
   </div>
 </section>
 
-<footer>
-  Kids Makeup Studio · [Address / City: USER TO FILL] · Instagram: [USER TO FILL]<br>
-  Photos parents' written consent tho vaduthunnam.
-</footer>
-
-<div class="sticky"><a class="btn" href="#bait">Free Checklist</a><a class="btn wa" id="wa" href="#">WhatsApp</a></div>
+<footer>Kids Makeup Studio · [Address / City: USER TO FILL] · Instagram: [USER TO FILL]</footer>
+<div class="sticky"><a class="btn" href="#register">FREE Seat Book</a><a class="btn wa" id="wa" href="#">WhatsApp</a></div>
 
 <script>
-// USER TO FILL: WhatsApp number with country code, digits only (e.g. 91XXXXXXXXXX)
-var WA_NUMBER = "91XXXXXXXXXX";
-var hello = encodeURIComponent("Namaste! Chinni Charitra gurinchi telusukovali.");
-["wa","wa2"].forEach(function(id){document.getElementById(id).href="https://wa.me/"+WA_NUMBER+"?text="+hello;});
+// ===== USER TO FILL (config) =====
+var CFG = {
+  WA_NUMBER: "91XXXXXXXXXX",   // WhatsApp number with country code, digits only
+  DATE: "",                    // e.g. "శనివారం, 20 డిసెంబర్"
+  TIME: "",                    // e.g. "సాయంత్రం 7:00"
+  DURATION: ""                 // e.g. "45 నిమిషాలు"
+};
+function set(cls,val,ph){document.querySelectorAll(cls).forEach(function(e){if(val)e.textContent=val;});}
+set(".js-date",CFG.DATE);set(".js-time",CFG.TIME);set(".js-dur",CFG.DURATION);
+
+var hello=encodeURIComponent("నమస్తే! చిన్ని చరిత్ర Workshop గురించి తెలుసుకోవాలి.");
+document.getElementById("wa").href="https://wa.me/"+CFG.WA_NUMBER+"?text="+hello;
 
 document.getElementById("f").addEventListener("submit",function(e){
   e.preventDefault();
-  var m = encodeURIComponent("Namaste! Chinni Charitra Look Checklist kavali.\n"+
-    "Peru: "+nm.value+"\nPapa age: "+ag.value+"\nCharacter: "+th.value+"\nEvent: "+dt.value);
-  window.open("https://wa.me/"+WA_NUMBER+"?text="+m,"_blank");
+  var m=encodeURIComponent("నమస్తే! చిన్ని చరిత్ర FREE Workshop కి Seat కావాలి.\nపేరు: "+nm.value+"\nWhatsApp: "+ph.value+"\nవయసు: "+ag.value+"\nCharacter: "+th.value+"\nEvent: "+dt.value);
+  window.open("https://wa.me/"+CFG.WA_NUMBER+"?text="+m,"_blank");
 });
 
-// Countdown to next Republic Day (Jan 26)
+document.querySelectorAll(".pain").forEach(function(p){
+  p.addEventListener("click",function(){p.classList.toggle("on");p.querySelector("i").textContent=p.classList.contains("on")?"✓":"";});
+});
+
 (function(){
-  var now=new Date(), y=now.getFullYear();
-  var t=new Date(y,0,26,0,0,0);
-  if(t<now) t=new Date(y+1,0,26,0,0,0);
-  var el=document.getElementById("timer");
-  function tick(){
-    var d=Math.max(0,t-new Date()),
-        days=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),mi=Math.floor(d%36e5/6e4);
-    el.innerHTML='<div><b>'+days+'</b><span>days</span></div><div><b>'+h+'</b><span>hours</span></div><div><b>'+mi+'</b><span>min</span></div>';
-  }
-  tick(); setInterval(tick,30000);
+  var now=new Date(),y=now.getFullYear(),t=new Date(y,0,26);
+  if(t<now)t=new Date(y+1,0,26);
+  var el=document.getElementById("cd");
+  function tick(){var d=Math.max(0,t-new Date()),
+    D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);
+    el.innerHTML='<div><b>'+D+'</b><span>రోజులు</span></div><div><b>'+H+'</b><span>గంటలు</span></div><div><b>'+M+'</b><span>నిమిషాలు</span></div>';}
+  tick();setInterval(tick,30000);
 })();
 </script>
 </body>
